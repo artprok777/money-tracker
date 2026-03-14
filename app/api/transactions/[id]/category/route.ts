@@ -1,3 +1,4 @@
+export const dynamic = 'force-dynamic'
 // app/api/transactions/[id]/category/route.ts
 import { NextResponse } from 'next/server'
 import { query } from '@/lib/db'

@@ -1,9 +1,10 @@
+export const dynamic = 'force-dynamic'
 // app/api/transactions/route.ts
 import { NextResponse } from 'next/server'
 import { query } from '@/lib/db'
 import { categorizeTransaction } from '@/lib/categorize'
 import { convertTransactionToEur } from '@/lib/exchangeRate'
-import { getDecryptedSettings } from '@/app/api/settings/route'
+import { getDecryptedSettings } from '@/lib/settings'
 import { Transaction } from '@/types'
 
 export async function GET(req: Request) {

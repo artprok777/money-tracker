@@ -1,6 +1,7 @@
+export const dynamic = 'force-dynamic'
 import { NextResponse } from 'next/server'
 import { createHmac } from 'crypto'
-import { getDecryptedSettings } from '@/app/api/settings/route'
+import { getDecryptedSettings } from '@/lib/settings'
 import { classifyWiseTransaction, WiseRawTransaction } from '@/lib/wiseClassifier'
 import { categorizeTransaction } from '@/lib/categorize'
 import { convertTransactionToEur } from '@/lib/exchangeRate'

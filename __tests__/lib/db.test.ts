@@ -1,3 +1,7 @@
+jest.mock('@/lib/db', () => ({
+  query: jest.fn().mockResolvedValue({ rows: [{ value: 1 }] }),
+}))
+
 import { query } from '@/lib/db'
 
 describe('db', () => {

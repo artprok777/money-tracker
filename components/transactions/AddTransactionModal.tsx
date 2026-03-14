@@ -73,7 +73,7 @@ export function AddTransactionModal({ open, onClose }: Props) {
             </div>
             <div className="w-24">
               <Label className="text-slate-400 text-xs">Валюта</Label>
-              <Select value={form.currency} onValueChange={v => setForm(f => ({ ...f, currency: v }))}>
+              <Select value={form.currency} onValueChange={v => setForm(f => ({ ...f, currency: v ?? f.currency }))}>
                 <SelectTrigger className="bg-slate-700 border-slate-600">
                   <SelectValue />
                 </SelectTrigger>
@@ -97,13 +97,13 @@ export function AddTransactionModal({ open, onClose }: Props) {
           </div>
 
           <div>
-            <Label className="text-slate-400 text-xs">Дата (необов'язково)</Label>
+            <Label className="text-slate-400 text-xs">Дата (необов&apos;язково)</Label>
             <Input value={form.date} onChange={e => setForm(f => ({ ...f, date: e.target.value }))}
               type="date" className="bg-slate-700 border-slate-600" />
           </div>
 
           <div>
-            <Label className="text-slate-400 text-xs">Нотатка (необов'язково)</Label>
+            <Label className="text-slate-400 text-xs">Нотатка (необов&apos;язково)</Label>
             <Input value={form.notes} onChange={e => setForm(f => ({ ...f, notes: e.target.value }))}
               placeholder="Обід з клієнтом, відшкодується..."
               className="bg-slate-700 border-slate-600" />

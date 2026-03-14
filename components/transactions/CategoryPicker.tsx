@@ -10,7 +10,7 @@ interface Props {
 export function CategoryPicker({ value, onChange, categories }: Props) {
   const visible = categories.filter(c => !['internal_conversion', 'internal_savings', 'refund'].includes(c.key))
   return (
-    <Select value={value} onValueChange={onChange}>
+    <Select value={value} onValueChange={(v) => v != null && onChange(v)}>
       <SelectTrigger className="bg-slate-700 border-slate-600">
         <SelectValue placeholder="Категорія" />
       </SelectTrigger>

@@ -1,4 +1,4 @@
-import type { Metadata } from 'next'
+import type { Metadata, Viewport } from 'next'
 import { Inter } from 'next/font/google'
 import './globals.css'
 import { BottomNav } from '@/components/layout/BottomNav'
@@ -8,6 +8,9 @@ const inter = Inter({ subsets: ['latin', 'cyrillic'] })
 export const metadata: Metadata = {
   title: 'Money Tracker',
   description: 'Персональний фінансовий трекер',
+}
+
+export const viewport: Viewport = {
   themeColor: '#0f172a',
 }
 

@@ -1,6 +1,7 @@
+export const dynamic = 'force-dynamic'
 // app/api/wise/sync/route.ts
 import { NextResponse } from 'next/server'
-import { getDecryptedSettings } from '@/app/api/settings/route'
+import { getDecryptedSettings } from '@/lib/settings'
 import { getAllTransfers, getBalances } from '@/lib/wise'
 import { classifyWiseTransaction } from '@/lib/wiseClassifier'
 import { categorizeTransaction } from '@/lib/categorize'

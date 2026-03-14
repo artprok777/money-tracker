@@ -49,6 +49,7 @@ export interface WiseTransfer {
     [key: string]: unknown
   }
   runningBalance?: { value: number; currency: string }
+  [key: string]: unknown
 }
 
 export async function getTransfers(

@@ -17,7 +17,7 @@ export function CategoryPieChart({ data }: Props) {
           </Pie>
           <Tooltip
             contentStyle={{ background: '#1e293b', border: 'none', borderRadius: 8 }}
-            formatter={(v: number, name: string) => [formatCurrency(v, 'EUR'), name]}
+            formatter={(v, name) => [formatCurrency(Number(v), 'EUR'), String(name)]}
           />
           <Legend formatter={(value) => <span className="text-xs text-slate-300">{value}</span>} />
         </PieChart>

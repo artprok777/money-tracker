@@ -16,7 +16,7 @@ export function MonthlyBarChart({ data }: Props) {
           <YAxis hide />
           <Tooltip
             contentStyle={{ background: '#1e293b', border: 'none', borderRadius: 8 }}
-            formatter={(v: number) => [formatCurrency(v, 'EUR'), 'Витрати']}
+            formatter={(v) => [formatCurrency(Number(v), 'EUR'), 'Витрати']}
           />
           <Bar dataKey="amount" fill="#22d3ee" radius={[4, 4, 0, 0]} />
         </BarChart>

@@ -24,7 +24,7 @@ export function SpendingChart({ data }: Props) {
           <Tooltip
             contentStyle={{ background: '#1e293b', border: 'none', borderRadius: 8 }}
             labelStyle={{ color: '#94a3b8' }}
-            formatter={(v: number) => [formatCurrency(v, 'EUR'), 'Витрати']}
+            formatter={(v) => [formatCurrency(Number(v), 'EUR'), 'Витрати']}
           />
           <Area type="monotone" dataKey="amount" stroke="#22d3ee" fill="url(#fill)" strokeWidth={2} />
         </AreaChart>
