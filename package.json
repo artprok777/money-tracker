@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "migrate": "ts-node -r tsconfig-paths/register scripts/migrate.ts"
+    "migrate": "ts-node --compiler-options '{\"module\":\"CommonJS\"}' -r tsconfig-paths/register scripts/migrate.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.3.0",
